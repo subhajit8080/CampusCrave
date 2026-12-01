@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QuickBite - order your campus food ahead and pick it up fresh, right on time.">
+  <title>QuickBite | Campus Food, Ready When You Are</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><div class="container announce-inner"><span>⚡ Skip the queue. Make the most of your break.</span><span>Campus pickup · Freshly prepared · Easy ordering</span></div></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="#home"><span class="logo-icon">qb</span><span>quick<span>bite</span><small>CAMPUS FOOD, ON YOUR TIME</small></span></a>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+      <nav id="navLinks">
+        <a href="#menu">Menu</a><a href="#how">How it works</a><a href="#track">Track order</a>
+        <button class="cart-nav" id="openCart">Cart <span id="cartCount">0</span></button>
+        <button class="btn btn-nav" id="loginOpen">Sign in</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill"><span class="live-dot"></span> MADE FOR YOUR CAMPUS LIFE</div>
+          <h1>Your break.<br>Your bite.<br><em>Your time.</em></h1>
+          <p>Order your favourite canteen food before the bell rings. Choose your pickup time, skip the queue and collect it fresh.</p>
+          <div class="hero-actions"><a href="#menu" class="btn">Explore the menu <span>↗</span></a><a href="#how" class="link-btn">How it works <span>→</span></a></div>
+          <div class="hero-note"><span class="note-icon">✓</span><span><strong>No waiting in line</strong><small>Your food, ready when you arrive.</small></span></div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-photo"></div>
+          <div class="floating-tag tag-top"><span>✦</span><div><strong>Freshly made</strong><small>Just for you</small></div></div>
+          <div class="floating-tag tag-bottom"><span class="clock">◷</span><div><strong>Pickup on time</strong><small>Choose your own slot</small></div></div>
+          <div class="hero-sticker">GOOD<br>FOOD<br><b>GOOD MOOD!</b></div>
+        </div>
+      </div>
+      <div class="hero-wave"></div>
+    </section>
+
+    <section class="quick-info"><div class="container info-grid"><div><span>01</span><strong>Choose your food</strong><small>Browse the campus menu</small></div><div><span>02</span><strong>Pick a time</strong><small>Order around your timetable</small></div><div><span>03</span><strong>Grab & go</strong><small>Collect without the queue</small></div></div></section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-head"><div><div class="eyebrow">THE CAMPUS FAVOURITES</div><h2>What are you <em>craving?</em></h2><p>Fresh, tasty and ready for your break.</p></div><div class="menu-search"><span>⌕</span><input id="searchFood" type="search" placeholder="Search food..."></div></div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All items</button><button class="filter" data-category="Snacks">Snacks</button><button class="filter" data-category="Meals">Meals</button><button class="filter" data-category="Drinks">Drinks</button><button class="filter" data-category="Quick Bites">Quick bites</button>
+        </div>
+        <div class="food-grid" id="foodGrid"></div>
+        <div class="menu-foot"><span>Showing our campus canteen favourites</span><span>Prices shown in ₹ · Sample menu</span></div>
+      </div>
+    </section>
+
+    <section class="how-section section" id="how">
+      <div class="container">
+        <div class="center-head"><div class="eyebrow">SIMPLE AS 1, 2, 3</div><h2>More break. <em>Less wait.</em></h2><p>Three easy steps between you and your favourite food.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><div class="step-number">01</div><div class="step-emoji">🍔</div><h3>Pick your favourites</h3><p>Explore the menu, choose what you love and add it to your cart.</p></article>
+          <article class="step-card featured"><div class="step-number">02</div><div class="step-emoji">🕒</div><h3>Choose pickup time</h3><p>Select a time slot that fits your break. The canteen gets your order in advance.</p></article>
+          <article class="step-card"><div class="step-number">03</div><div class="step-emoji">🛍️</div><h3>Collect and enjoy</h3><p>Head to the pickup counter at your chosen time. Your order will be ready!</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pickup-section section">
+      <div class="container pickup-grid"><div class="pickup-visual"><div class="pickup-circle">PICK<br><b>UP!</b></div><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&auto=format&fit=crop" alt="Bright campus cafe counter"></div><div class="pickup-copy"><div class="eyebrow">MADE FOR CAMPUS BREAKS</div><h2>Your time is<br><em>too valuable</em><br>to spend in a queue.</h2><p>Whether you have a 15-minute break between lectures or a relaxed lunch hour, QuickBite helps you plan ahead. Order before class, pick your slot and enjoy your food without the rush.</p><div class="pickup-points"><span>✓ Convenient pickup slots</span><span>✓ Order status updates</span><span>✓ Easy re-ordering</span></div><a href="#menu" class="btn">Order something tasty <span>↗</span></a></div></div>
+    </section>
+
+    <section class="track-section section" id="track"><div class="container track-wrap"><div><div class="eyebrow light">YOUR ORDER, YOUR UPDATE</div><h2>Already ordered?<br><em>Check its status.</em></h2><p>Enter your QuickBite order ID. When you reach the pickup counter, check in to start the waiting-time clock.</p><div class="guarantee-mini">⏱ More than 30 minutes after check-in? <strong>Your order is FREE.</strong></div></div><form class="track-form" id="trackForm"><label for="trackId">Order ID</label><div class="track-input-row"><input id="trackId" placeholder="e.g. QB-123456" required><button class="btn btn-dark" type="submit">Track order →</button></div><div id="trackResult" class="track-result" aria-live="polite">Your order updates will appear here.</div></form></div></section>
+
+    <section class="section review-section" id="reviews"><div class="container review-layout"><div><div class="eyebrow">YOUR VOICE MATTERS</div><h2>Rate the food.<br><em>Rate our timing.</em></h2><p>Only students with a completed demo order can submit feedback. Help the canteen improve every break.</p></div><div class="review-promise"><div class="review-star">★ ★ ★ ★ ★</div><h3>Quality is non-negotiable.</h3><p>Rate taste, freshness, overall food quality and pickup time after your order is completed.</p><div class="review-metrics"><span>🍽 Food quality</span><span>🥬 Freshness</span><span>⏱ Time management</span></div></div></div></section>
+
+    <section class="section faq-section"><div class="container faq-grid"><div><div class="eyebrow">GOOD TO KNOW</div><h2>Quick answers.<br><em>Happy breaks.</em></h2><p>Here's what students usually ask.</p></div><div class="faqs"><details open><summary>How does QuickBite work?</summary><p>Choose items, add them to your cart, select a pickup date and time slot, then place your demo order. The canteen can prepare it before you arrive.</p></details><details><summary>Can I choose when to collect my food?</summary><p>Yes. Select one of the available pickup slots during checkout. In this demo, slots are examples and are not connected to a live canteen schedule.</p></details><details><summary>What if I wait more than 30 minutes?</summary><p>The proposed QuickBite guarantee measures from your pickup-counter check-in until the order is handed to you. If the wait is over 30 minutes, the entire order is free. In a real launch, check-in and handover must be recorded by the system/canteen staff.</p></details><details><summary>Do I need to pay online?</summary><p>This project includes demo payment choices: pay at pickup, UPI demo and card demo. No real payment is processed.</p></details><details><summary>Will I get a real order confirmation?</summary><p>This front-end prototype stores sample orders in your browser only. A real service needs a secure server, database and canteen dashboard.</p></details></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><div><a class="logo logo-light" href="#home"><span class="logo-icon">qb</span><span>quick<span>bite</span><small>CAMPUS FOOD, ON YOUR TIME</small></span></a><p>Good food should fit your schedule. Built for busy campus days and better breaks.</p></div><div><h4>Explore</h4><a href="#menu">Food menu</a><a href="#how">How it works</a><a href="#track">Track order</a></div><div><h4>Pickup point</h4><p>College Main Canteen<br>Pickup Counter 01<br>Open during campus hours</p></div><div><h4>Need help?</h4><p>Ask the canteen team<br>or contact your campus coordinator.</p><span class="footer-chip">Made for campus life ✦</span></div></div><div class="container footer-bottom"><span>© 2026 QuickBite. Student project prototype.</span><span>Fresh food. Zero queue. More you-time.</span></div></footer>
+
+  <div class="overlay" id="cartOverlay"><aside class="drawer"><div class="drawer-head"><div><div class="eyebrow">YOUR SELECTION</div><h2>Your cart <span id="drawerCount">(0)</span></h2></div><button class="close" data-close="cartOverlay">×</button></div><div id="cartItems" class="cart-items"><div class="empty-cart">Your cart is looking hungry. Add something delicious!</div></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><button class="btn btn-block" id="checkoutButton">Continue to pickup details <span>→</span></button><small>Demo checkout · No real payment</small></div></aside></div>
+
+  <div class="overlay" id="checkoutOverlay"><div class="dialog"><button class="close dialog-close" data-close="checkoutOverlay">×</button><div class="eyebrow">ALMOST THERE</div><h2>Plan your <em>pickup.</em></h2><p class="dialog-sub">Tell us when you'll swing by the canteen.</p><form id="checkoutForm"><div class="form-two"><label>Your name<input name="studentName" placeholder="e.g. Aanya Sharma" required></label><label>College / Student ID<input name="studentId" placeholder="e.g. 24CS101" required></label></div><label>Pickup date<input name="pickupDate" id="pickupDate" type="date" required></label><label>Choose pickup time<select name="pickupTime" required><option value="">Select a slot</option><option>10:00 AM – 10:15 AM</option><option>10:15 AM – 10:30 AM</option><option>10:30 AM – 10:45 AM</option><option>10:45 AM – 11:00 AM</option><option>11:00 AM – 11:15 AM</option><option>11:15 AM – 11:30 AM</option><option>12:30 PM – 12:45 PM</option><option>12:45 PM – 1:00 PM</option><option>1:00 PM – 1:15 PM</option><option>1:15 PM – 1:30 PM</option><option>1:30 PM – 1:45 PM</option></select></label><label>Payment preference<select name="payment" required><option value="Pay at pickup">Pay at pickup</option><option value="UPI (demo only)">UPI (demo only)</option><option value="Card (demo only)">Card (demo only)</option></select></label><label>Special note <span class="optional">(optional)</span><textarea name="note" rows="2" placeholder="Less spicy, no onions..."></textarea></label><div class="checkout-total"><span>Total to pay</span><strong id="checkoutTotal">₹0</strong></div><button class="btn btn-block" type="submit">Place pre-order <span>↗</span></button><small class="safe-note">Prototype only. No real payment or confirmed canteen order is made.</small></form></div></div>
+
+  <div class="overlay" id="successOverlay"><div class="dialog success-dialog"><button class="close dialog-close" data-close="successOverlay">×</button><div class="success-mark">✓</div><div class="eyebrow">ORDER REQUEST SAVED</div><h2>You're all <em>set!</em></h2><p class="dialog-sub">Your demo pre-order has been saved in this browser.</p><div class="order-ticket"><span>YOUR ORDER ID</span><strong id="successOrderId">QB-000000</strong><div id="successOrderSummary"></div></div><p class="small-muted">Show this order ID at the demo pickup counter. In a real deployment, the canteen would receive this order through a secure backend.</p><button class="btn btn-block" id="doneButton">Back to QuickBite</button></div></div>
+
+  <div class="overlay" id="loginOverlay"><div class="dialog login-dialog"><button class="close dialog-close" data-close="loginOverlay">×</button><div class="eyebrow">WELCOME TO QUICKBITE</div><h2>Sign in with your <em>mobile.</em></h2><p class="dialog-sub">Choose how you are ordering today.</p><form id="loginForm"><label>Account type<select id="loginAccountType" name="accountType"><option value="student">College student</option><option value="visitor">Outside visitor</option></select></label><label>Mobile number<input id="loginPhone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="Enter 10-digit mobile number" required></label><label id="studentIdWrap">Student ID<input id="loginStudentId" name="studentId" type="text" placeholder="e.g. 24CS101" required></label><div id="visitorOtpWrap" hidden><label>OTP number<input id="loginOtp" name="otp" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="Enter 6-digit OTP"></label><small class="safe-note">Demo only: use OTP 123456. Real SMS verification needs a backend service.</small></div><button class="btn btn-block" type="submit">Continue <span>→</span></button></form><p class="small-muted">This prototype does not send SMS or create a real account.</p></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
